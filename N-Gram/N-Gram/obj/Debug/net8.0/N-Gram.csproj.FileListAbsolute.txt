@@ -1,0 +1,23 @@
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\N-Gram.exe
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\BİLİM İŞ BAŞINDA.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\DEĞİŞİM.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_1.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_2.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_3.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_4.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_5.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_6.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\grimms-fairy-tales_7.txt
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\N-Gram.deps.json
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\N-Gram.runtimeconfig.json
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\N-Gram.dll
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\bin\Debug\net8.0\N-Gram.pdb
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.AssemblyInfoInputs.cache
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.AssemblyInfo.cs
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.csproj.CoreCompileInputs.cache
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.dll
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\refint\N-Gram.dll
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.pdb
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\N-Gram.genruntimeconfig.cache
+C:\Users\İMDAT SÖNMEZ\N-Gram\N-Gram\obj\Debug\net8.0\ref\N-Gram.dll
